@@ -7,6 +7,8 @@
 
 > **Automatically detects when disconnected Voicemeeter hardware output devices (`A1`-`A5`) come back online and reconnects them to their original output slots without restarting the Voicemeeter audio engine.**
 
+![Before and after automatic reconnection in Voicemeeter](preview.webp)
+
 ---
 
 ## The Problem This Solves
